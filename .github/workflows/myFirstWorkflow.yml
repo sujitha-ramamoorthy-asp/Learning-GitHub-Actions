@@ -7,6 +7,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Running Single Command in JOB1
-      run: echo "Hi, this is my first GitHub Workflow"
+        run: echo "Hi, this is my first GitHub Workflow"
       - name: Checking OS release for Github Hosted Runner
-      run: cat /etc/os-release
+        run: cat /etc/os-release
